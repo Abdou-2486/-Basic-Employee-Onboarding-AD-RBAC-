@@ -28,5 +28,7 @@ Then I created 4 Organization Units (OU) to Matches all 4 NorthStar departments 
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
+* Designed department-based OU structure (Finance, HR, IT, Operations).
+* Implemented RBAC with security groups mapped to each department.
 * Built consistent, automate, scalable users account provisioning processes.
 * Help Northstar to meet HIPAA security requirements.
