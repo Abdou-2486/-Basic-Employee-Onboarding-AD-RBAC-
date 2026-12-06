@@ -1,0 +1,10 @@
+Domain name: NMG.com
+Domain Controller name: NMG-DC01
+
+Static IP: 
+        IP: 192.168.4.200
+        Msk: 255.255.252.0
+        gW: 192.168.4.1
+       DNS: 192.168.4.200
+
+date completed : 12/01/2026
