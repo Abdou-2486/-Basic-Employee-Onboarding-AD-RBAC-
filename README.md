@@ -1,13 +1,12 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-NorthStar medical group is a mid-size healthcare organization with over 200 employees that has relied on a MSP to manage its IT infrastructure for more than a decade. Over time, Inadequate IT management, a lack of standardized procedures, inconsistence security policies and manual users account provisioning have created significant operational inefficiencies security vulnerabilities putting the company at HIPPA risk.
+NorthStar medical group is a mid-size healthcare organization with over 200 employees that has relied on a MSP to manage its Identity and access management for more than a decade. Over time, Inadequate Identity management, a lack of standardized procedures, inconsistence security policies and manual users account provisioning have created significant operational inefficiencies security vulnerabilities putting the company at HIPPA risk.
 As a newly hire, I have been tasked to solve this problem. 
 
 ## Solution Overview
-To overcome this problem, I have built from scratch a new active directory with a Domaine NMG.com to centralized identity and access management.
-Then I created 4 Organization Units (OU) to Matches all 4 NorthStar departments to logically organized Users according to their department. Then I created 4 security groups attached to each OU to standardize access management across the company. Then I have provisioned  15 users accounts using consistent naming conventions and standardized attributes including UPN and SAMAccountName respecting the RBAC principle. This system will automate future onboarding and offboarding processes of employee and therefore enabling the company to meet HIPPA security requirements.
-
+I designed and Implemented a Basic centralized Active Directory infrastructure using the NMG.com domain to modernize Northstar's identity and access management. The solution includes four Organizational Units (OUs) aligned with the company's departments, four security groups implementing Role-Based Access Control (RBAC), and 15 users accounts provisioned using standardized naming conventions and account attributes.
+This Basic architecture strengthens security, simplifies administration, establishes a foundation for automated employee onboarding and offboarding, and supports HIPAA compliance requirements.
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
 
