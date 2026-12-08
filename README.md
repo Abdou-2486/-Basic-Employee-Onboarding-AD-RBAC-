@@ -8,7 +8,7 @@ As a newly hire, I have been tasked to solve this problem.
 I designed and Implemented a Basic centralized Active Directory infrastructure using the NMG.com domain to modernize Northstar's identity and access management. The solution includes four Organizational Units (OUs) aligned with the company's departments, four security groups implementing Role-Based Access Control (RBAC), and 15 users accounts provisioned using standardized naming conventions and account attributes.
 This Basic architecture strengthens security, simplifies administration, establishes a foundation for automated employee onboarding and offboarding, and supports HIPAA compliance requirements.
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+https://www.loom.com/share/e8ba01560ac6419985419e5f261ad3d1
 
 ## Tools Used
 * Windows Server
