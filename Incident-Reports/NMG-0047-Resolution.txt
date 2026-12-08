@@ -9,7 +9,7 @@ Root cause: I found out that Jane's account was mistakenly provisioned as member
 
 Fix applied: I moved Jane's account from Operations OU to HR OU and from Operations-Users group to HR-Users group. 
 
-Verification: Jane confirmed that she is now able to get access to HR shared resources and her desktop looks like her teammate.
+Verification: Jane confirmed that she is now able to get access to HR shared resources and her desktop looks like her teammates.
 
 Date resolved: 12/4/2026
 
